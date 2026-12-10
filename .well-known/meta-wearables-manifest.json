@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Tether",
+  "description": "Start and steer Claude Code sessions on your own PC.",
+  "appearance": {
+    "theme_color": "#C58600",
+    "icon": {
+      "src": "../icon.png",
+      "type": "monochrome"
+    }
+  }
+}
